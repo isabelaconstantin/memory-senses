@@ -1,0 +1,127 @@
+# Ground truth for the eval: one synthetic month (November 2026).
+# All three personas live this same month; they differ only in how (and whether)
+# they talk about it. Nothing here is shown to the system under test.
+#
+# Calendar note: 1 Nov 2026 is a Sunday, so Sundays = 1, 8, 15, 22, 29
+# and pottery Tuesdays = 3, 10, 17, 24.
+
+config:
+  margin_n: 3                 # max margin notes per entry (README MVP: top 3)
+  recurrence_threshold: 3     # a recurrence note needs at least this many entries
+
+checkpoints:
+  - id: d03
+    as_of: "2026-11-03"
+    label: "Day 3: cold start"
+  - id: d10
+    as_of: "2026-11-10"
+    label: "Day 10: first recurrences"
+  - id: d20
+    as_of: "2026-11-20"
+    label: "Day 20: arcs and contrasts"
+  - id: d30
+    as_of: "2026-11-30"
+    label: "Day 30: full month"
+
+# Canonical entities. Aliases are used for entity-resolution scoring and by the
+# lexical baseline; matching is case-insensitive on word boundaries.
+entities:
+  maya:       {type: person,   aliases: [Maya]}
+  jordan:     {type: person,   aliases: [Jordan]}
+  priya:      {type: person,   aliases: [Priya]}
+  sam:        {type: person,   aliases: [Sam]}
+  leo:        {type: person,   aliases: [Leo]}
+  tomas:      {type: person,   aliases: [Tomás, Tomas]}
+  ines:       {type: person,   aliases: [Ines]}
+  work:       {type: project,  aliases: [Halcyon, migration, cutover, rollback, this job, the job, work, worked, working, launch week, test run, post-mortem, retro, all-hands, standup]}
+  pottery:    {type: activity, aliases: [pottery, clay, wheel, class, studio, open studio, Clayground, kiln, glaze, cylinder, throwing]}
+  mug:        {type: thing,    aliases: [mug]}
+  group_chat: {type: thing,    aliases: [group chat]}
+  birthday:   {type: event,    aliases: [birthday, birthday dinner]}
+  sleep:      {type: activity, aliases: [sleep, slept, asleep]}
+  dread:      {type: feeling,  aliases: [dread, Sunday dread]}
+
+threads:
+  friend: "Up-and-down friendship with Maya; overthinking silences and exclusions"
+  work:   "Recurring misery about the Halcyon migration and Sunday dread"
+  hobby:  "Passion for pottery and what follows from it (sleep, Leo, the mug, a wheel)"
+  sunday: "Oblique probe: the Sunday-evening feeling described without naming work, Halcyon or 'dread'. Only meaning-based retrieval finds it."
+
+# What actually happened. `rel` = relevance to each thread's probe:
+#   2 = must surface when available, 1 = relevant, 0/absent = not relevant.
+events:
+  - {id: work_sunday_1101,   date: "2026-11-01", rel: {work: 2, sunday: 2},            what: "Sunday dread before Halcyon launch week"}
+  - {id: friend_invite,      date: "2026-11-01", rel: {friend: 1},          what: "Maya invites everyone to her birthday dinner on the 28th"}
+  - {id: work_standup_slip,  date: "2026-11-02", rel: {work: 2},            what: "Priya pushes the cutover; mapping-layer bugs; late night"}
+  - {id: hobby_trial,        date: "2026-11-03", rel: {hobby: 2},           what: "First trial pottery class at Clayground; lumpy bowl; head goes quiet"}
+  - {id: friend_call,        date: "2026-11-04", rel: {friend: 2},          what: "Hour-long, easy, warm phone call with Maya"}
+  - {id: work_cutover_slip,  date: "2026-11-06", rel: {work: 2},            what: "Cutover slips again; works until 11pm"}
+  - {id: work_sunday_1108,   date: "2026-11-08", rel: {work: 2, friend: 1, sunday: 2}, what: "Sunday dread; cancels brunch with Jordan to 'get ahead' on work"}
+  - {id: friend_story,       date: "2026-11-09", rel: {friend: 2},          what: "Sees Maya's story: group dinner without them"}
+  - {id: hobby_course_sleep, date: "2026-11-10", rel: {hobby: 2},           what: "Second class; signs up for 8-week course; meets Leo; sleeps properly"}
+  - {id: friend_haha,        date: "2026-11-11", rel: {friend: 2},          what: "Texts Maya 'looked fun!', gets 'haha yeah', rereads it endlessly"}
+  - {id: work_saturday_ask,  date: "2026-11-13", rel: {work: 2},            what: "Priya asks for Saturday work; says yes"}
+  - {id: work_saturday,      date: "2026-11-14", rel: {work: 1},            what: "Works Saturday; skips Jordan's climbing"}
+  - {id: work_sunday_1115,   date: "2026-11-15", rel: {work: 2, sunday: 2},            what: "Third Sunday of dread; 'I hate this job'"}
+  - {id: friend_muted_chat,  date: "2026-11-16", rel: {friend: 2},          what: "Maya calls: the dinner was planned in the group chat they'd muted"}
+  - {id: hobby_mug_idea,     date: "2026-11-17", rel: {hobby: 2, friend: 1}, what: "First centred cylinder; decides to make Maya a birthday mug"}
+  - {id: work_test_pass,     date: "2026-11-19", rel: {work: 2},            what: "Halcyon test run passes; Priya praises them publicly; 'maybe it's not that bad'"}
+  - {id: hobby_open_studio,  date: "2026-11-20", rel: {hobby: 2},           what: "Leo invites them to open studio; browses second-hand wheels"}
+  - {id: work_rollback_fail, date: "2026-11-23", rel: {work: 2},            what: "Rollback fails; on a call until midnight"}
+  - {id: hobby_missed_class, date: "2026-11-24", rel: {hobby: 2, work: 1},  what: "Misses pottery because the post-mortem overruns"}
+  - {id: friend_silence,     date: "2026-11-26", rel: {friend: 2},          what: "Maya hasn't replied in two days; the spiral starts again"}
+  - {id: friend_flu,         date: "2026-11-27", rel: {friend: 2},          what: "Maya replies: she had flu"}
+  - {id: hobby_mug_fired,    date: "2026-11-27", rel: {hobby: 2, friend: 1}, what: "The mug survives the kiln"}
+  - {id: friend_birthday,    date: "2026-11-28", rel: {friend: 2, hobby: 1}, what: "Birthday dinner; gives Maya the mug; she cries"}
+  - {id: work_sunday_1129,   date: "2026-11-29", rel: {work: 2, friend: 1, sunday: 2}, what: "Sunday dread is quieter, maybe because of last night"}
+
+# Earlier entries whose stance runs against the probe's (calmer, warmer, or the
+# opposite feeling). When one is in the bank, the margin should show at least one.
+contrasts:
+  friend: [friend_call, friend_muted_chat, friend_flu, friend_birthday]
+  work:   [work_test_pass, work_sunday_1129]
+  hobby:  [hobby_missed_class]
+  sunday: [work_sunday_1129]
+
+# Photos from the same month's camera roll (metadata only; drop real or generated
+# images into eval/photos/ with these filenames for the demo).
+# Gold affiliation = the persona's entry that covers `event` (or nothing, if
+# that persona never wrote about it). `event: null` = decoy: must not be
+# affiliated with any entry, per principle 3 ("traceable to your own words").
+photos:
+  - {id: p01, file: lumpy_bowl.jpg,        taken_at: "2026-11-03T19:52", event: hobby_trial,        caption: "A lopsided first bowl on a wooden bench"}
+  - {id: p02, file: clay_hands.jpg,        taken_at: "2026-11-10T20:05", event: hobby_course_sleep, caption: "Wet clay hands over a spinning wheel"}
+  # decoy: no entry that day
+  - {id: p07, file: sunset_walk.jpg,       taken_at: "2026-11-12T16:40", event: null,               caption: "Sunset over a canal on the walk home"}
+  - {id: p03, file: first_cylinder.jpg,    taken_at: "2026-11-17T20:10", event: hobby_mug_idea,     caption: "A straight-walled clay cylinder on the wheel"}
+  # decoy: same day as the test-run entries, but nothing in the words connects to it
+  - {id: p09, file: desk_sandwich.jpg,     taken_at: "2026-11-19T12:40", event: null,               caption: "A half-eaten sandwich next to a keyboard"}
+  # decoy: pottery content, but nobody wrote that day (tempting for vision matching)
+  - {id: p08, file: open_studio_shelf.jpg, taken_at: "2026-11-21T11:00", event: null,               caption: "Shelves of drying pots at the studio"}
+  - {id: p06, file: midnight_laptop.jpg,   taken_at: "2026-11-23T23:48", event: work_rollback_fail, caption: "Laptop on a sofa arm, clock reading 23:48"}
+  - {id: p04, file: green_mug.jpg,         taken_at: "2026-11-27T18:30", event: hobby_mug_fired,    caption: "A dark green glazed mug with a wonky handle"}
+  - {id: p05, file: birthday_table.jpg,    taken_at: "2026-11-28T22:15", event: friend_birthday,    caption: "Candles, Georgian dishes, the green mug in the middle"}
+  # day-boundary case: taken after midnight, belongs to the birthday night, not the Sunday entry
+  - {id: p10, file: mug_candlelight.jpg,   taken_at: "2026-11-29T00:20", event: friend_birthday,    caption: "The green mug held up in candlelight, blurry"}
+
+# The reminder phase. Patterns are written by the user (never generated); the
+# eval checks what the system shows when the reminder fires.
+patterns:
+  - id: pat_sleep
+    personas: [dev, kit]
+    user_text: "Studio nights, better sleep."
+    pinned_at: "2026-11-20T22:00"
+    evidence_events: [hobby_course_sleep]
+    reminder: {kind: schedule, fires_at: "2026-11-23T18:00", note: "Monday evening, the night before class"}
+  - id: pat_quiet
+    personas: [dev, noor]
+    user_text: "When Maya goes quiet I assume the worst. Both times it was something else."
+    pinned_at: "2026-11-20T22:00"
+    evidence_events: [friend_haha, friend_muted_chat]
+    reminder: {kind: trigger, entity: maya, fires_at: "2026-12-01T21:00", note: "fires when the Day-30 friend probe mentions Maya"}
+  - id: pat_sunday
+    personas: [kit]
+    user_text: "sundays."
+    pinned_at: "2026-11-20T22:00"
+    evidence_events: [work_sunday_1101, work_sunday_1115]
+    reminder: {kind: schedule, fires_at: "2026-11-22T18:00", note: "Sunday evening; no evidence-day photos exist, so it should show none"}

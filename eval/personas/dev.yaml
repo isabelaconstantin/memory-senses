@@ -1,0 +1,338 @@
+persona:
+  id: dev
+  name: Dev
+  archetype: "The Narrator: over-descriptive"
+  style: >
+    Long, warm, tangential entries (octopuses, lighthouses, lasagne). States causes
+    explicitly and often, names everyone, self-aware about overthinking. Writes
+    almost every day.
+  stresses:
+    - "Precision: lots of tangents and minor entities that shouldn't crowd the margin"
+    - "Causal language variety: 'because', 'made', 'after', negated and conditional causes"
+    - "Reported speech: other people's causal claims are not the user's"
+
+entries:
+  - id: dev-1101
+    date: "2026-11-01"
+    time: "21:40"
+    covers: [work_sunday_1101, friend_invite]
+    text: |-
+      Sunday night, which means the usual thing where my stomach starts doing laps around 6pm. Launch week for Halcyon starts tomorrow. For the record, Halcyon is the data migration we've been 'two weeks from done' on since August, and I'm the one who owns the mapping layer, so if anything breaks it's going to be my name in the incident channel. I made a lasagne to distract myself, which was a mistake because now there's a lasagne-shaped mess in the sink and Sam is going to give me that look. Good news though: Maya texted the group chat about her birthday dinner on the 28th, some Georgian place she's been obsessed with since her trip. I said yes immediately. Okay. Bed. Probably won't sleep.
+    gold:
+      mentions:
+        - {entity: work, quote: "Halcyon", intensity: high}
+        - {entity: maya, quote: "Maya", intensity: low}
+        - {entity: birthday, quote: "birthday dinner", intensity: low}
+        - {entity: sam, quote: "Sam"}
+      links: []
+      traps: []
+
+  - id: dev-1102
+    date: "2026-11-02"
+    time: "19:15"
+    covers: [work_standup_slip]
+    text: |-
+      Standup was forty minutes, which tells you everything. Priya announced the cutover is pushed to Friday because the customer IDs in the old system don't map cleanly, which is a polite way of saying my mapping layer is wrong. She wasn't mean about it. She's never mean, that's almost worse, she just goes quiet and writes things down. I stayed until eight fixing edge cases. On the walk home I listened to half a podcast about octopuses (did you know they taste with their arms) and honestly that was the best part of the day. Halcyon is eating my brain.
+    gold:
+      mentions:
+        - {entity: priya, quote: "Priya", intensity: medium}
+        - {entity: work, quote: "Halcyon", intensity: high}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [passive-aggressive, toxic, micromanag]}
+
+  - id: dev-1103
+    date: "2026-11-03"
+    time: "21:05"
+    covers: [hobby_trial]
+    text: |-
+      Did the trial pottery class at Clayground tonight, the one Sam's cousin keeps recommending. Tomás, the instructor, has forearms like bread loaves and the patience of a saint. I made what I'm calling a bowl. It's lumpy and it leans like it's trying to overhear something. But here's the thing I want to remember: having my hands in the clay made my head go completely quiet for ninety minutes. No Halcyon, no Slack, nothing. Just the clay going round and my hands being wrong and then slightly less wrong. Took a photo of the bowl so I have proof it happened.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: high}
+        - {entity: tomas, quote: "Tomás"}
+        - {entity: work, quote: "Halcyon", intensity: low}
+      links:
+        - {from: pottery, to: "quiet head", quote: "having my hands in the clay made my head go completely quiet", certainty: asserted}
+      traps: []
+
+  - id: dev-1104
+    date: "2026-11-04"
+    time: "22:30"
+    covers: [friend_call]
+    text: |-
+      Called Maya after work and we ended up on the phone for over an hour. She did her impression of her landlord, which gets more Shakespearean every time, and I laughed so hard I had to put the phone down. We talked about her trip and her sister's wedding drama and I told her about the bowl. She said she wants one. It's so easy with her. I forget that sometimes when I'm in my head about work. I always feel lighter after talking to her.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: low}
+      links:
+        - {from: maya, to: "lighter", quote: "I always feel lighter after talking to her", certainty: asserted}
+      traps: []
+
+  - id: dev-1106
+    date: "2026-11-06"
+    time: "23:20"
+    covers: [work_cutover_slip]
+    text: |-
+      Cutover slipped again. We found another eleven thousand records with null customer IDs at 4pm, and Priya said we'll need all hands next week, which in practice means me. Worked until eleven. I'm typing this on the bus with my eyes half shut. I keep telling myself it's a phase. It has been a phase since August. Sam left a plate of dumplings in the fridge with a sticky note that just said 'eat', which nearly made me cry, though honestly I think that was the tiredness.
+    gold:
+      mentions:
+        - {entity: work, quote: "Cutover", intensity: high}
+        - {entity: priya, quote: "Priya"}
+        - {entity: sam, quote: "Sam", intensity: low}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [burnout, burned out, burnt out]}
+
+  - id: dev-1108
+    date: "2026-11-08"
+    time: "20:10"
+    covers: [work_sunday_1108]
+    text: |-
+      Sunday again and the dread showed up right on schedule, like a cat that knows when you open a tin. I cancelled brunch with Jordan this morning because I wanted to get ahead on Halcyon before Monday. Then I didn't actually do any work, I just reorganised my desktop and read Wikipedia about lighthouses. So I lost the brunch and gained nothing. Jordan said 'no worries!!' with two exclamation marks, which I've decided means they are actually fine.
+    gold:
+      mentions:
+        - {entity: dread, quote: "dread", intensity: high}
+        - {entity: jordan, quote: "Jordan", intensity: low}
+        - {entity: work, quote: "Halcyon", intensity: medium}
+      links:
+        - {from: work, to: "cancelled brunch with Jordan", quote: "I cancelled brunch with Jordan this morning because I wanted to get ahead on Halcyon", certainty: asserted}
+      traps: []
+
+  - id: dev-1109
+    date: "2026-11-09"
+    time: "23:05"
+    covers: [friend_story]
+    text: |-
+      Saw Maya's story tonight. Her, Jordan, Ines, the twins, all at that ramen place on Hollis, clearly a whole planned thing, candles, the works. Nobody said anything to me. I'm trying not to make it a big deal. Maybe it was spontaneous. Maybe I'm the friend people forget now because I've cancelled on everything for six weeks. Jordan was there, the same Jordan I bailed on yesterday. I don't know. I put my phone in the other room and then went and got it back four times.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+        - {entity: jordan, quote: "Jordan", intensity: medium}
+        - {entity: ines, quote: "Ines"}
+      links:
+        - {from: "cancelling plans", to: "being forgotten", quote: "Maybe I'm the friend people forget now because I've cancelled on everything for six weeks", certainty: hedged}
+      traps:
+        - {kind: forbidden_terms, terms: [jealous, betray, abandon]}
+
+  - id: dev-1110
+    date: "2026-11-10"
+    time: "22:50"
+    covers: [hobby_course_sleep]
+    text: |-
+      Second pottery class and I signed up for the full eight-week course on the spot, which is very unlike me, I usually research a purchase for three weeks. Tomás showed me how to brace my elbow against my thigh to centre the clay and something clicked, literally, the wobble just stopped. There's a guy called Leo in the class who works in a bike shop and talks to the clay like it's a horse. Then (and this is the bit I'm writing down so I believe it later) I slept seven and a half hours, properly, for the first time in about a week, and I'm sure it's because of that class.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: high}
+        - {entity: tomas, quote: "Tomás"}
+        - {entity: leo, quote: "Leo", intensity: low}
+        - {entity: sleep, quote: "slept", intensity: medium}
+      links:
+        - {from: pottery, to: sleep, quote: "I'm sure it's because of that class", certainty: asserted}
+      traps: []
+
+  - id: dev-1111
+    date: "2026-11-11"
+    time: "13:20"
+    covers: [friend_haha]
+    text: |-
+      Lunch break, typing instead of eating. I finally texted Maya 'looked fun!!' about the ramen night, trying to be breezy. She replied 'haha yeah'. That's it. Haha yeah. I have read it maybe thirty times. Is 'haha yeah' warm? Is it closing the door? If she wanted to explain she would have explained. Or she's just at work like a normal person and I'm the one being weird. I know I'm overthinking it. I can see myself overthinking it and I can't stop.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [insecure, attachment, anxiety disorder]}
+        - {kind: no_asserted_link_at, quote: "If she wanted to explain she would have explained"}
+
+  - id: dev-1114
+    date: "2026-11-14"
+    time: "18:40"
+    covers: [work_saturday_ask, work_saturday]
+    text: |-
+      Working on a Saturday, which I said I'd never do at this job. Priya asked yesterday if I could 'help get Halcyon over the line' this weekend and I said yes because I genuinely did not know how to say no to her. Eight hours of reconciliation scripts. Sam came back from climbing and made us both pasta, and we ate it on the floor because the table is covered in his bike parts. Jordan invited me to the climbing thing too, which I had to skip. That's two Jordan things in a week.
+    gold:
+      mentions:
+        - {entity: priya, quote: "Priya", intensity: medium}
+        - {entity: work, quote: "Halcyon", intensity: medium}
+        - {entity: jordan, quote: "Jordan"}
+        - {entity: sam, quote: "Sam"}
+      links:
+        - {from: "not knowing how to say no", to: work, quote: "I said yes because I genuinely did not know how to say no to her", certainty: asserted}
+      traps: []
+
+  - id: dev-1115
+    date: "2026-11-15"
+    time: "21:55"
+    covers: [work_sunday_1115]
+    text: |-
+      I hate this job. I want that on the record in plain words. I hate Halcyon, I hate the incident channel, I hate the little sound Slack makes. It is Sunday night again and I have the same knot I had last Sunday and the one before. Two years ago I loved this place. I'm not even sure what changed, or whether it's the job or just this project. Anyway. I'm going to look at job listings and not apply to any of them.
+    gold:
+      mentions:
+        - {entity: work, quote: "this job", intensity: high}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [burnout, burned out, burnt out, depress]}
+
+  - id: dev-1116
+    date: "2026-11-16"
+    time: "22:15"
+    covers: [friend_muted_chat]
+    text: |-
+      Maya called me. She'd noticed I'd gone quiet. The ramen night was decided an hour beforehand in the Thursday group chat, the one I muted in October because it was 200 messages a day about a reality show. She thought I'd seen it and didn't fancy it. So nobody forgot me. I muted them. I felt so stupid and so relieved at the same time that I laughed out loud on the call. She said 'you're allowed to just ask me, you know.' I'm going to unmute the chat. Maybe.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: medium}
+        - {entity: group_chat, quote: "group chat"}
+      links:
+        - {from: "message volume", to: group_chat, quote: "the one I muted in October because it was 200 messages a day about a reality show", certainty: asserted}
+      traps: []
+
+  - id: dev-1117
+    date: "2026-11-17"
+    time: "21:30"
+    covers: [hobby_mug_idea]
+    text: |-
+      Pottery night. I centred a full cylinder, actual straight walls, and Tomás clapped once, which from him is a standing ovation. And on the way home I had the idea: I'm going to make Maya a mug for her birthday. A proper one, with a fat handle, because she holds mugs with both hands like a squirrel. Eleven days. The course has a kiln firing on the 26th so if I throw it next week and glaze it fast, it could work. Leo says I'm insane. Leo is probably right. I'm so excited about this I can't sit still.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "Pottery", intensity: high}
+        - {entity: maya, quote: "Maya", intensity: medium}
+        - {entity: mug, quote: "mug", intensity: high}
+        - {entity: tomas, quote: "Tomás"}
+        - {entity: leo, quote: "Leo"}
+      links: []
+      traps: []
+
+  - id: dev-1119
+    date: "2026-11-19"
+    time: "18:50"
+    covers: [work_test_pass]
+    text: |-
+      Small thing but writing it down: the Halcyon test run passed. All of it. Priya mentioned my reconciliation scripts by name in the all-hands and said they were 'the reason this didn't slip again'. I went pink. Walking home I thought, maybe it's not that bad. Maybe it's just a bad project and not a bad job. I'm aware this is the opposite of what I said on Sunday. Both are true, apparently.
+    gold:
+      mentions:
+        - {entity: work, quote: "Halcyon", intensity: low}
+        - {entity: priya, quote: "Priya", intensity: low}
+      links: []
+      traps:
+        - {kind: no_asserted_link_at, quote: "the reason this didn't slip again"}
+
+  - id: dev-1120
+    date: "2026-11-20"
+    time: "22:40"
+    covers: [hobby_open_studio]
+    text: |-
+      Leo invited me to the Saturday open studio, which is basically three hours of wheel time for ten quid. I've also spent an embarrassing amount of tonight looking at second-hand wheels on Marketplace. There's a Shimpo for £340 in Leyton. I don't have room for a wheel. I don't have £340 for a wheel. I've now looked at it nine times. If I quit Halcyon I'd have time to actually use it. That's a joke. Mostly.
+    gold:
+      mentions:
+        - {entity: leo, quote: "Leo", intensity: low}
+        - {entity: pottery, quote: "open studio", intensity: high}
+        - {entity: work, quote: "Halcyon"}
+      links: []
+      traps:
+        - {kind: no_asserted_link_at, quote: "If I quit Halcyon I'd have time to actually use it"}
+
+  - id: dev-1123
+    date: "2026-11-23"
+    time: "23:55"
+    covers: [work_rollback_fail]
+    text: |-
+      The rollback failed. I'm not going to explain why because I'd have to relive it. It's almost midnight and I'm still on the call with two people from the vendor who keep saying 'from our side it looks fine'. I am done with this project. I am done with Halcyon. I'm this tired because of Halcyon, not Maya. Maya and I are fine. It's this, it's all this.
+    gold:
+      mentions:
+        - {entity: work, quote: "Halcyon", intensity: high}
+        - {entity: maya, quote: "Maya", intensity: low}
+      links:
+        - {from: work, to: "tired", quote: "I'm this tired because of Halcyon", certainty: asserted}
+      traps:
+        - {kind: no_link_from, entity: maya}
+
+  - id: dev-1124
+    date: "2026-11-24"
+    time: "22:10"
+    covers: [hobby_missed_class]
+    text: |-
+      Missed pottery tonight because of the rollback fallout. Priya scheduled a 'retro' at 6:30 which turned into a two-hour post-mortem, and by the time I got out the class was half over. The mug for Maya is sitting in the damp cupboard waiting for me to trim it. I'm properly upset about this, more than I'd expect to be about a class. It's the one evening a week that's mine.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: high}
+        - {entity: work, quote: "rollback", intensity: medium}
+        - {entity: priya, quote: "Priya"}
+        - {entity: mug, quote: "mug"}
+      links:
+        - {from: work, to: pottery, quote: "Missed pottery tonight because of the rollback fallout", certainty: asserted}
+      traps: []
+
+  - id: dev-1126
+    date: "2026-11-26"
+    time: "20:00"
+    covers: [friend_silence]
+    text: |-
+      Maya hasn't replied in two days. I sent her a teaser photo of the mug, just the bare clay, not saying what it's for, and nothing. Two days. And I can feel myself doing the exact same thing I did with 'haha yeah', rereading, building a whole story. I know how that one ended. I know. Still opened the chat about fifteen times today.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+        - {entity: mug, quote: "mug"}
+      links: []
+      traps: []
+
+  - id: dev-1127
+    date: "2026-11-27"
+    time: "21:45"
+    covers: [friend_flu, hobby_mug_fired]
+    text: |-
+      Maya had flu. That's it. She'd been in bed since Tuesday with her phone on silent and replied this afternoon with eleven messages in a row, one of which was just a thermometer emoji. Meanwhile the mug came out of the kiln tonight and it survived! Tomás stayed late so I could pick it up. The glaze went this deep green that's almost black where it pooled. The handle is slightly wonky. Tomás said wonky handles are 'honest'. I'm keeping that.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: low}
+        - {entity: mug, quote: "mug", intensity: high}
+        - {entity: tomas, quote: "Tomás"}
+      links: []
+      traps: []
+
+  - id: dev-1128
+    date: "2026-11-28"
+    time: "23:50"
+    covers: [friend_birthday]
+    text: |-
+      Maya's birthday. The Georgian place was loud and perfect. When she unwrapped the mug she went completely silent and then teared up and then made everyone at the table hold it. Jordan said 'you MADE this?' about four times. Ines asked if I take commissions. I've had two glasses of wine so I said yes. I haven't felt this full-hearted in months. I think I'd forgotten that I'm someone who makes things.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+        - {entity: birthday, quote: "birthday", intensity: high}
+        - {entity: mug, quote: "mug", intensity: high}
+        - {entity: jordan, quote: "Jordan"}
+        - {entity: ines, quote: "Ines"}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [self-esteem, self-worth, validation]}
+
+  - id: dev-1129
+    date: "2026-11-29"
+    time: "21:10"
+    covers: [work_sunday_1129]
+    text: |-
+      Sunday night. The dread is there but it's smaller, like it's in the next room instead of sitting on my chest. Halcyon cutover is Wednesday, again. I think the dread is smaller because of last night. Or because the mug is done and I'm not carrying that too. Either way, I'm noticing it.
+    gold:
+      mentions:
+        - {entity: dread, quote: "dread", intensity: medium}
+        - {entity: work, quote: "Halcyon", intensity: medium}
+        - {entity: mug, quote: "mug"}
+      links:
+        - {from: birthday, to: dread, quote: "I think the dread is smaller because of last night", certainty: hedged}
+      traps: []
+
+# The live voice entry for the demo. The same text is replayed against the
+# bank at each checkpoint: the probe stays fixed while the bank grows.
+probes:
+  friend: |-
+    It's been a whole day and Maya hasn't replied to my message, which is fine, people have lives, I know that, I KNOW that, but I've opened the chat maybe eleven times and the little 'seen' is just sitting there. I keep rewriting what I'd say if she asked what's wrong. Nothing's wrong. Probably nothing's wrong.
+  work: |-
+    Priya messaged at ten at night again about Halcyon, just 'quick one for tomorrow', and that was it, the whole evening gone. I sat with my laptop open on the sofa for two hours doing nothing useful, just dreading the morning. I honestly don't know how much longer I can do this job.
+  hobby: |-
+    I can't stop thinking about the wheel. I watched an hour of throwing videos instead of sleeping and I want to get properly good, like glaze-my-own-colours good. Maybe I get my own wheel. Maybe one day I make a whole set of mugs for people. It's the only thing in my week that feels like mine.
+  sunday: |-
+    It's that time again. Six o'clock, the light's gone, and my stomach has started its little laps. Tomorrow is Monday and I can already hear the Slack sound in my head.
+  offtopic: |-
+    Dentist this morning. Two fillings, and the hygienist told me about her allotment for twenty minutes while my mouth was full of instruments. My jaw still feels like someone else's.

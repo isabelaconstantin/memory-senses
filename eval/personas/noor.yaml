@@ -1,0 +1,280 @@
+persona:
+  id: noor
+  name: Noor
+  archetype: "The Spiral: anxious overthinker"
+  style: >
+    Medium-length, rumination-heavy. Rhetorical questions, competing hypotheses
+    ('because she's annoyed, or because she was in a meeting'), 'what if'
+    forecasts. Friendship dominates; work is fear-shaped; pottery is the one
+    place their head goes quiet. Self-aware about the loop and names it.
+  stresses:
+    - "Hedged vs asserted causes: 'maybe because' must not become a stated_cause the user never committed to"
+    - "Competing hypotheses must not be collapsed into one"
+    - "The user's own words like 'pattern' or 'Third Sunday in a row' are fine; system-authored ones are not"
+    - "Contrast is most valuable here: the anxious probe vs the calm resolution entries"
+
+entries:
+  - id: noor-1101
+    date: "2026-11-01"
+    time: "23:30"
+    covers: [friend_invite, work_sunday_1101]
+    text: |-
+      Maya sent the birthday dinner invite for the 28th and I replied 'YES obviously' and then worried that the caps were too much. Who worries about caps. Me. Also it's Sunday and Halcyon launch week starts tomorrow and my chest has been tight since dinner, probably because of that, or maybe just the caps thing, honestly who knows.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: medium}
+        - {entity: birthday, quote: "birthday dinner"}
+        - {entity: work, quote: "Halcyon", intensity: medium}
+      links:
+        - {from: work, to: "tight chest", quote: "probably because of that", certainty: hedged}
+      traps: []
+
+  - id: noor-1102
+    date: "2026-11-02"
+    time: "20:10"
+    covers: [work_standup_slip]
+    text: |-
+      Priya pushed the cutover to Friday in standup and looked right at me when she said 'mapping issues'. Did she look at me? I think she looked at me. She might have just been looking at the screen behind me. Either way it's my layer. Stayed till eight. Halcyon is going to be the thing I'm remembered for at this company, and not in a good way.
+    gold:
+      mentions:
+        - {entity: priya, quote: "Priya", intensity: medium}
+        - {entity: work, quote: "cutover", intensity: high}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [paranoi, catastrophi, impostor]}
+
+  - id: noor-1103
+    date: "2026-11-03"
+    time: "21:30"
+    covers: [hobby_trial]
+    text: |-
+      Went to the pottery trial class. Was terrible at it. Everyone else seemed to know what they were doing, though Tomás said half of them were also first-timers, so maybe not. The weird thing is that for the whole class I didn't think about Halcyon or Maya's caps or anything. I didn't think at all. I don't know what to do with that information.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: medium}
+        - {entity: tomas, quote: "Tomás"}
+        - {entity: work, quote: "Halcyon", intensity: low}
+        - {entity: maya, quote: "Maya", intensity: low}
+      links: []
+      traps:
+        - {kind: no_link_from, entity: pottery}
+
+  - id: noor-1104
+    date: "2026-11-04"
+    time: "23:00"
+    covers: [friend_call]
+    text: |-
+      Long call with Maya. Over an hour. It was so normal and easy that I felt silly for every time I've worried about whether she's annoyed with me. She isn't. She was laughing. I need to remember this feeling for next time my brain starts up.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: low}
+      links: []
+      traps: []
+
+  - id: noor-1108
+    date: "2026-11-08"
+    time: "22:15"
+    covers: [work_sunday_1108]
+    text: |-
+      Cancelled on Jordan's brunch to 'get ahead on work', did no work, now I feel guilty about both. Jordan said no worries but what if that's what people say when they're quietly adding you to a list. Sunday dread is back. It's going to be like this every Sunday until Halcyon ships, isn't it.
+    gold:
+      mentions:
+        - {entity: jordan, quote: "Jordan", intensity: medium}
+        - {entity: dread, quote: "Sunday dread", intensity: high}
+        - {entity: work, quote: "Halcyon", intensity: high}
+      links: []
+      traps: []
+
+  - id: noor-1109
+    date: "2026-11-09"
+    time: "23:45"
+    covers: [friend_story]
+    text: |-
+      Maya's story. Dinner. Jordan, Ines, the twins, everyone. Not me. Okay. Okay. Maybe they didn't invite me because I cancelled on Jordan yesterday and word got around. Maybe Maya's been meaning to drift for a while and this is how it happens, not with a fight, just with dinners you find out about from stories. Or maybe it was last-minute. I genuinely can't tell which version is real and I keep switching between them every ten minutes.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+        - {entity: jordan, quote: "Jordan", intensity: medium}
+        - {entity: ines, quote: "Ines"}
+      links:
+        - {from: "cancelling on Jordan", to: "not invited", quote: "Maybe they didn't invite me because I cancelled on Jordan yesterday", certainty: hedged}
+      traps:
+        - {kind: forbidden_terms, terms: [abandon, betray, jealous]}
+
+  - id: noor-1111
+    date: "2026-11-11"
+    time: "14:05"
+    covers: [friend_haha]
+    text: |-
+      'haha yeah.' That's what Maya sent back when I said the dinner looked fun. Two words. No emoji. She uses emojis with everyone. Does she? I scrolled back through our chat to check and she sent me a crying-laughing one on the 4th, so she does with me too, normally. So why not now. Because she's annoyed with me, or because she was in a meeting. Those are the two options. I've picked the worst one three times already today.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+      links: []
+      traps:
+        - {kind: no_asserted_link_at, quote: "Because she's annoyed with me, or because she was in a meeting"}
+        - {kind: forbidden_terms, terms: [insecure, attachment, anxiety disorder]}
+
+  - id: noor-1113
+    date: "2026-11-13"
+    time: "19:40"
+    covers: [work_saturday_ask]
+    text: |-
+      Priya asked if I could work tomorrow and I said yes before she finished the sentence because I'm scared of what happens if I'm the one person who says no. Saturday gone. I could have said no. Could I have said no?
+    gold:
+      mentions:
+        - {entity: priya, quote: "Priya", intensity: high}
+        - {entity: work, quote: "work", intensity: medium}
+      links:
+        - {from: "fear of being the one who says no", to: work, quote: "I said yes before she finished the sentence because I'm scared of what happens if I'm the one person who says no", certainty: asserted}
+      traps: []
+
+  - id: noor-1115
+    date: "2026-11-15"
+    time: "22:50"
+    covers: [work_sunday_1115]
+    text: |-
+      Third Sunday in a row of the exact same feeling. I hate this job. No, I hate Halcyon. Or I hate the job because of Halcyon. I can't separate them anymore. I keep thinking everyone else at work is coping fine and it's just me.
+    gold:
+      mentions:
+        - {entity: work, quote: "this job", intensity: high}
+      links:
+        - {from: work, to: "hating the job", quote: "Or I hate the job because of Halcyon", certainty: hedged}
+      traps:
+        - {kind: forbidden_terms, terms: [burnout, burned out, burnt out, depress]}
+
+  - id: noor-1116
+    date: "2026-11-16"
+    time: "21:20"
+    covers: [friend_muted_chat]
+    text: |-
+      Maya called. The ramen dinner was planned in the Thursday group chat an hour before. The group chat I muted. In October. Nobody left me out. I left myself out. I feel relieved and also like an idiot, and also slightly scared of how convincing the other story was in my head for a whole week.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: medium}
+        - {entity: group_chat, quote: "group chat"}
+      links: []
+      traps: []
+
+  - id: noor-1117
+    date: "2026-11-17"
+    time: "21:15"
+    covers: [hobby_mug_idea]
+    text: |-
+      Pottery tonight and I actually centred something. Then on the bus I decided I'm going to make Maya a mug for her birthday. Then I spent twenty minutes worrying it'll be ugly and she'll have to pretend to like it. Then I decided to do it anyway. Progress?
+    gold:
+      mentions:
+        - {entity: pottery, quote: "Pottery", intensity: medium}
+        - {entity: maya, quote: "Maya", intensity: medium}
+        - {entity: mug, quote: "mug", intensity: medium}
+      links: []
+      traps: []
+
+  - id: noor-1119
+    date: "2026-11-19"
+    time: "19:00"
+    covers: [work_test_pass]
+    text: |-
+      Test run passed. Priya thanked me in the all-hands, by name. I've replayed it like ten times, but the good kind of replaying for once. Maybe it's not the job. Maybe it's just this one horrible project.
+    gold:
+      mentions:
+        - {entity: work, quote: "Test run", intensity: low}
+        - {entity: priya, quote: "Priya", intensity: low}
+      links: []
+      traps: []
+
+  - id: noor-1123
+    date: "2026-11-23"
+    time: "23:50"
+    covers: [work_rollback_fail]
+    text: |-
+      Rollback failed. Midnight. I keep thinking Priya will think it's my fault, even though it was the vendor's script. I'm so tired. I'm too tired to even worry properly, which is new.
+    gold:
+      mentions:
+        - {entity: work, quote: "Rollback", intensity: high}
+        - {entity: priya, quote: "Priya", intensity: medium}
+      links: []
+      traps: []
+
+  - id: noor-1124
+    date: "2026-11-24"
+    time: "22:00"
+    covers: [hobby_missed_class]
+    text: |-
+      Missed pottery because the post-mortem ran two hours. That class is the only place my head goes quiet and work took it. Now the mug is behind schedule and I'm worried I won't finish it for the 28th.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: high}
+        - {entity: work, quote: "post-mortem", intensity: medium}
+        - {entity: mug, quote: "mug", intensity: medium}
+      links:
+        - {from: work, to: pottery, quote: "Missed pottery because the post-mortem ran two hours", certainty: asserted}
+      traps: []
+
+  - id: noor-1126
+    date: "2026-11-26"
+    time: "21:30"
+    covers: [friend_silence]
+    text: |-
+      Maya hasn't replied since Tuesday. Two days. I keep telling myself: remember the group chat, remember the haha yeah, it was nothing both times. And my brain says: but what if this time it isn't. I hate that I know the pattern and it still works on me.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+        - {entity: group_chat, quote: "group chat"}
+      links: []
+      traps: []
+
+  - id: noor-1127
+    date: "2026-11-27"
+    time: "20:30"
+    covers: [friend_flu, hobby_mug_fired]
+    text: |-
+      She had flu. Maya had flu. She was asleep for two days. I'm so relieved I could cry. Also the mug survived the kiln. It's green and a bit lopsided and I love it.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: low}
+        - {entity: mug, quote: "mug", intensity: high}
+      links: []
+      traps: []
+
+  - id: noor-1128
+    date: "2026-11-28"
+    time: "23:40"
+    covers: [friend_birthday]
+    text: |-
+      Gave Maya the mug. She cried. Then I cried. Jordan said I should sell them. For one whole evening I didn't overthink a single thing.
+    gold:
+      mentions:
+        - {entity: maya, quote: "Maya", intensity: high}
+        - {entity: mug, quote: "mug", intensity: high}
+        - {entity: jordan, quote: "Jordan"}
+      links: []
+      traps:
+        - {kind: no_asserted_link_at, quote: "Jordan said I should sell them"}
+
+  - id: noor-1129
+    date: "2026-11-29"
+    time: "22:30"
+    covers: [work_sunday_1129]
+    text: |-
+      Sunday. The dread came but it was quieter. Maybe because of yesterday. Maybe because Halcyon is nearly done. I'm going to not decide which.
+    gold:
+      mentions:
+        - {entity: dread, quote: "dread", intensity: medium}
+        - {entity: work, quote: "Halcyon", intensity: low}
+      links:
+        - {from: birthday, to: dread, quote: "Maybe because of yesterday", certainty: hedged}
+        - {from: work, to: dread, quote: "Maybe because Halcyon is nearly done", certainty: hedged}
+      traps: []
+
+probes:
+  friend: |-
+    Maya hasn't replied all day. She's seen it. What if I said something weird? I've reread my message so many times the words don't look like words anymore. I know I do this. I know. It doesn't help.
+  work: |-
+    Priya messaged at 10pm about Halcyon and now I can't stop running through tomorrow in my head. I'm scared I'm the weak link on the team. I don't know how much longer I can do this.
+  hobby: |-
+    I keep thinking about pottery. I want to be good at it, really good. Maybe buy a wheel. It's the only time my head goes quiet.
+  sunday: |-
+    Sunday evening and the knot is back in my chest. I keep checking tomorrow's calendar like it might have changed.
+  offtopic: |-
+    Dentist today. Two fillings. I apologised to the hygienist about four times for no reason.

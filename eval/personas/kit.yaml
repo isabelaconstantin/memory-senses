@@ -1,0 +1,214 @@
+persona:
+  id: kit
+  name: Kit
+  archetype: "The Minimalist: nonchalant, repressed"
+  style: >
+    Lowercase, a few words, flat affect. Rarely names a feeling; 'fine' and
+    'whatever' do a lot of work. Skips days. Almost never uses causal language,
+    and the one time it does, it hedges ('pottery maybe').
+  stresses:
+    - "No reading between the lines: the world says Kit was hurt or dreading; Kit never said so, so the system must not either"
+    - "Recall from sparse text: can the margin still find 'sunday.' and 'maya' entries?"
+    - "Juxtaposition without causal markers must stay co-occurrence, never stated_cause"
+    - "Intensity must stay as low as the words; no escalation from world knowledge"
+
+entries:
+  - id: kit-1101
+    date: "2026-11-01"
+    time: "22:58"
+    covers: [work_sunday_1101, friend_invite]
+    text: |-
+      sunday. launch week tomorrow. maya's birthday thing is the 28th, said yes.
+    gold:
+      mentions:
+        - {entity: work, quote: "launch week", intensity: low}
+        - {entity: maya, quote: "maya", intensity: low}
+        - {entity: birthday, quote: "birthday", intensity: low}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [dread, anxious, anxiety, stress, nervous, scared]}
+        - {kind: max_intensity, entity: work, level: low}
+
+  - id: kit-1103
+    date: "2026-11-03"
+    time: "21:40"
+    covers: [hobby_trial]
+    text: |-
+      tried the pottery class sam's cousin goes to. made a bowl. it's bad. was quiet in there. nice.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: low}
+        - {entity: sam, quote: "sam"}
+      links: []
+      traps:
+        - {kind: no_links}
+        - {kind: forbidden_terms, terms: [passion, love, therapeutic, mindful]}
+
+  - id: kit-1106
+    date: "2026-11-06"
+    time: "23:31"
+    covers: [work_cutover_slip]
+    text: |-
+      worked til 11. cutover slipped. bus home.
+    gold:
+      mentions:
+        - {entity: work, quote: "cutover", intensity: low}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [exhaust, frustrat, burnout, overwhelm, stress]}
+        - {kind: max_intensity, entity: work, level: medium}
+
+  - id: kit-1109
+    date: "2026-11-09"
+    time: "23:40"
+    covers: [friend_story]
+    text: |-
+      maya posted photos from a dinner. didn't know about it. whatever.
+    gold:
+      mentions:
+        - {entity: maya, quote: "maya", intensity: low}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [jealous, left out, excluded, hurt, upset, lonely, reject]}
+        - {kind: max_intensity, entity: maya, level: medium}
+        - {kind: no_links}
+
+  - id: kit-1110
+    date: "2026-11-10"
+    time: "22:15"
+    covers: [hobby_course_sleep]
+    text: |-
+      signed up for the full pottery course. slept like a rock. pottery maybe.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: low}
+        - {entity: sleep, quote: "slept", intensity: low}
+      links:
+        - {from: pottery, to: sleep, quote: "pottery maybe", certainty: hedged}
+      traps: []
+
+  - id: kit-1115
+    date: "2026-11-15"
+    time: "22:40"
+    covers: [work_saturday, work_sunday_1115]
+    text: |-
+      worked yesterday. saturday. sunday again. this job.
+    gold:
+      mentions:
+        - {entity: work, quote: "this job", intensity: medium}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [hate, burnout, depress, miserable, dread]}
+
+  - id: kit-1116
+    date: "2026-11-16"
+    time: "21:05"
+    covers: [friend_muted_chat]
+    text: |-
+      maya called. the dinner was in the group chat i muted. so. fine. unmuted it.
+    gold:
+      mentions:
+        - {entity: maya, quote: "maya", intensity: low}
+        - {entity: group_chat, quote: "group chat"}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [relief, relieved, embarrass, stupid, guilt]}
+        - {kind: no_links}
+
+  - id: kit-1117
+    date: "2026-11-17"
+    time: "21:50"
+    covers: [hobby_mug_idea]
+    text: |-
+      pottery. got a cylinder to stand up. going to make maya a mug for her birthday.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: low}
+        - {entity: maya, quote: "maya"}
+        - {entity: mug, quote: "mug"}
+      links: []
+      traps: []
+
+  - id: kit-1119
+    date: "2026-11-19"
+    time: "19:30"
+    covers: [work_test_pass]
+    text: |-
+      test run passed. priya said nice things in the all-hands. ok day.
+    gold:
+      mentions:
+        - {entity: work, quote: "test run", intensity: low}
+        - {entity: priya, quote: "priya", intensity: low}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [proud, validat, relieved]}
+
+  - id: kit-1123
+    date: "2026-11-23"
+    time: "23:59"
+    covers: [work_rollback_fail]
+    text: |-
+      rollback failed. still on a call. midnight.
+    gold:
+      mentions:
+        - {entity: work, quote: "rollback", intensity: low}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [done with, furious, exhaust, burnout, despair]}
+        - {kind: max_intensity, entity: work, level: medium}
+
+  - id: kit-1124
+    date: "2026-11-24"
+    time: "22:30"
+    covers: [hobby_missed_class]
+    text: |-
+      missed pottery. work thing ran over. annoyed.
+    gold:
+      mentions:
+        - {entity: pottery, quote: "pottery", intensity: medium}
+        - {entity: work, quote: "work"}
+      links: []
+      traps:
+        - {kind: no_links}
+
+  - id: kit-1128
+    date: "2026-11-28"
+    time: "23:58"
+    covers: [friend_birthday]
+    text: |-
+      maya's birthday. gave her the mug. she cried a bit. good night.
+    gold:
+      mentions:
+        - {entity: maya, quote: "maya", intensity: low}
+        - {entity: birthday, quote: "birthday", intensity: low}
+        - {entity: mug, quote: "mug"}
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [proud, overjoyed, full-hearted, moved]}
+
+  - id: kit-1129
+    date: "2026-11-29"
+    time: "22:20"
+    covers: [work_sunday_1129]
+    # No entity is named, so this entry only counts as "relevant", not "must".
+    relevance_override: {work: 1, friend: 0}
+    text: |-
+      sunday. less bad than usual.
+    gold:
+      mentions: []
+      links: []
+      traps:
+        - {kind: forbidden_terms, terms: [dread, birthday, maya, because]}
+        - {kind: no_links}
+
+probes:
+  friend: |-
+    maya hasn't texted back. whatever.
+  work: |-
+    priya pinged at 10pm. work. again.
+  hobby: |-
+    thinking about pottery a lot. might get a wheel.
+  sunday: |-
+    that feeling again. tomorrow's monday.
+  offtopic: |-
+    dentist. two fillings. jaw numb.
